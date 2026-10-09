@@ -1,0 +1,43 @@
+{
+  "brand": "PHOTO LAB",
+  "title": "База знаний",
+  "subtitle": "Единый источник истины для сотрудников",
+  "roles": [
+    {
+      "id": "photographer",
+      "label": "Фотограф",
+      "file": "photographer.json",
+      "ready": true
+    },
+    {
+      "id": "printer",
+      "label": "Печатник",
+      "file": null,
+      "ready": false
+    },
+    {
+      "id": "sales",
+      "label": "Продажник",
+      "file": null,
+      "ready": false
+    },
+    {
+      "id": "shift-lead",
+      "label": "Старший смены",
+      "file": null,
+      "ready": false
+    },
+    {
+      "id": "manager",
+      "label": "Управляющий",
+      "file": null,
+      "ready": false
+    },
+    {
+      "id": "office",
+      "label": "Офис",
+      "file": null,
+      "ready": false
+    }
+  ]
+}
